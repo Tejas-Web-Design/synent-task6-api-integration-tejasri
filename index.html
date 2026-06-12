@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>WeatherSphere Pro</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/cards.css">
+    <link rel="stylesheet" href="./css/themes.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body class="dark">
+
+    <!-- Background Animation -->
+    <div id="weatherBackground"></div>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h1>WeatherSphere Pro</h1>
+
+        </div>
+
+        <div class="header-controls">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button id="locationBtn">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                Location
+            </button>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- =========================
+         MAIN DASHBOARD
+    ========================== -->
+
+    <main class="dashboard">
+
+        <!-- Current Weather -->
+
+        <section class="card current-weather-card">
+
+            <div id="currentWeather">
+
+                <h2>Loading Weather...</h2>
+
+            </div>
+
+        </section>
+
+        <!-- Air Quality -->
+
+        <section class="card air-quality-card">
+
+            <h2>Air Quality</h2>
+
+            <div id="airQuality">
+
+            </div>
+
+        </section>
+
+        <!-- Sunrise Sunset -->
+
+        <section class="card sunrise-card">
+
+            <h2>Sunrise & Sunset</h2>
+
+            <div id="sunriseSunset">
+
+            </div>
+
+        </section>
+
+        <!-- Hourly Forecast -->
+
+        <section class="card hourly-card">
+
+            <div class="card-header">
+
+                <h2>Today's Forecast</h2>
+
+            </div>
+
+            <div
+                id="hourlyForecast"
+                class="hourly-container">
+
+            </div>
+
+        </section>
+
+        <!-- 5 Day Forecast -->
+
+        <section class="card forecast-card">
+
+            <div class="card-header">
+
+                <h2>5-Day Forecast</h2>
+
+            </div>
+
+            <div id="forecastContainer">
+
+            </div>
+
+        </section>
+
+        <!-- Weather Details -->
+
+        <section class="card details-card">
+
+            <h2>Weather Details</h2>
+
+            <div id="weatherDetails">
+
+            </div>
+
+        </section>
+
+        <!-- Lifestyle Tips -->
+
+        <section class="card lifestyle-card">
+
+            <h2>Lifestyle Tips</h2>
+
+            <div id="lifestyleTips">
+
+            </div>
+
+        </section>
+
+        <!-- Weather Insight -->
+
+        <section class="card insight-card">
+
+            <h2>Weather Insight</h2>
+
+            <div id="weatherInsight">
+
+            </div>
+
+        </section>
+
+        <!-- Recent Searches -->
+
+        <section class="card recent-card">
+
+            <h2>Recent Searches</h2>
+
+            <ul id="recentSearches">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- =========================
+         LOADING OVERLAY
+    ========================== -->
+
+    <div id="loadingOverlay">
+
+        <div class="loader"></div>
+
+        <p>Loading Weather...</p>
+
+    </div>
+
+    <!-- =========================
+         ERROR MESSAGE
+    ========================== -->
+
+    <div id="errorMessage">
+
+    </div>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="./js/config.js"></script>
+    <script src="./js/storage.js"></script>
+    <script src="./js/themes.js"></script>
+    <script src="./js/api.js"></script>
+    <script src="./js/ui.js"></script>
+    <script src="./js/lifestyle.js"></script>
+    <script src="./js/weatherEffects.js"></script>
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>
