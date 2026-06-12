@@ -120,6 +120,7 @@ weather-sphere-pro/
 
 ## Live Preview
 
+https://wheather-api-integration.netlify.app/
 
 ---
 
@@ -128,7 +129,7 @@ weather-sphere-pro/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/weather-sphere-pro.git
+git clone https://github.com/Tejas-Web-Design/synent-task6-api-integration-tejasri
 ```
 
 ### 2. Navigate to Project Folder
