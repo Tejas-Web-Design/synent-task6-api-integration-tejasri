@@ -1,0 +1,38 @@
+@media(max-width:1200px){
+
+    .dashboard{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .card{
+        grid-column:span 1 !important;
+    }
+}
+
+@media(max-width:768px){
+
+    .header{
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .header-controls{
+
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .header-controls input{
+
+        width:100%;
+    }
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+    }
+}

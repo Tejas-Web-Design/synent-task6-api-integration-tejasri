@@ -1,0 +1,225 @@
+.card{
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 28px;
+
+    padding: 24px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.12);
+
+     transition:
+    all .3s ease;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-6px);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.15);
+}
+
+
+.current-weather-card{
+    grid-column:span 6;
+    min-height:260px;
+}
+
+.air-quality-card{
+    grid-column:span 3;
+    min-height:260px;
+}
+
+.sunrise-card{
+    grid-column:span 3;
+    min-height:260px;
+}
+
+.hourly-card{
+    grid-column:span 6;
+    min-height:280px;
+}
+
+.forecast-card{
+    grid-column:span 3;
+}
+
+.details-card{
+    grid-column:span 3;
+}
+
+.lifestyle-card{
+    grid-column:span 4;
+}
+
+.insight-card{
+    grid-column:span 4;
+}
+
+.recent-card{
+    grid-column:span 4;
+}
+
+.card h2{
+    margin-bottom:18px;
+}
+
+.hourly-container{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding-bottom:10px;
+}
+
+.hour-card{
+
+    min-width:100px;
+
+    padding:15px;
+
+    border-radius:18px;
+
+    text-align:center;
+}
+
+.forecast-day{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:14px 0;
+}
+
+.weather-main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.weather-main h1{
+
+    font-size:8rem;
+
+    font-weight:800;
+
+    line-height:1;
+
+    background:
+    linear-gradient(
+        135deg,
+        #38bdf8,
+        #60a5fa
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+.detail-box{
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:16px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+}
+
+.sun-item{
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border-radius:16px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    text-align:center;
+}
+
+#weatherBackground{
+
+    position: fixed;
+    inset: 0;
+
+    background:
+    linear-gradient(
+        135deg,
+        #5d6d7e,
+        #c3cfe2
+    );
+
+    z-index:-1;
+
+    background:
+linear-gradient(
+135deg,
+#f6d365,
+#fda085
+);
+
+background:
+linear-gradient(
+135deg,
+#89f7fe,
+#66a6ff
+);
+
+background:
+linear-gradient(
+135deg,
+#4b6cb7,
+#182848
+);
+
+background:
+linear-gradient(
+135deg,
+#232526,
+#414345
+);
+
+background:
+linear-gradient(
+135deg,
+#0f2027,
+#203a43,
+#2c5364
+);
+}
+
+
+
+.detail-grid{
+
+    display:grid;
+
+    gap:15px;
+}
+
+.detail-item{
+
+    padding:14px;
+
+    border-radius:16px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:
+    space-between;
+}
